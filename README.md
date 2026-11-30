@@ -14,15 +14,15 @@ x install thrift
 
 ## Code insight
 
-Total: **407,297** lines of code across **925** files in the top 5 languages.
+Total: **408,946** lines of code across **927** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 91,738 | 15,234 | 14,865 | 233 |
-| Java | 33,696 | 11,240 | 5,985 | 318 |
-| C | 24,337 | 3,751 | 4,780 | 86 |
-| Go | 24,168 | 5,334 | 3,072 | 159 |
-| Ruby | 20,227 | 3,439 | 3,807 | 129 |
+| Cpp | 91,867 | 15,265 | 14,889 | 234 |
+| Java | 33,846 | 11,269 | 6,002 | 319 |
+| C | 24,609 | 3,769 | 4,820 | 86 |
+| Go | 24,262 | 5,344 | 3,080 | 159 |
+| Ruby | 20,298 | 3,447 | 3,819 | 129 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.25.0` (2026-09-30)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-30
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 10,974 · **Forks**: 4,131 · **Open issues**: 0 · **Contributors**: 525
+- **Stars**: 10,974 · **Forks**: 4,130 · **Open issues**: 0 · **Contributors**: 525
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 1900 · **Open PRs**: 39 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 8621
+- **Releases**: 19 · **Merged PRs**: 1900 · **Open PRs**: 39 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 8640
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 134 | 33 | 0 | 0 | 128 |
-| last60d | 2026-09-30 | 1 | 214 | 33 | 0 | 0 | 308 |
-| 90d | 2026-08-31 | 1 | 419 | 35 | 0 | 0 | 618 |
-| last180d | 2026-06-02 | 2 | 588 | 39 | 0 | 0 | 901 |
-| 360d | 2025-12-04 | 3 | 871 | 39 | 0 | 0 | 1261 |
-| last720d | 2024-12-09 | 4 | 1027 | 39 | 0 | 0 | 1545 |
+| 30d | 2026-10-31 | 0 | 134 | 33 | 0 | 0 | 147 |
+| last60d | 2026-10-01 | 0 | 201 | 33 | 0 | 0 | 327 |
+| 90d | 2026-09-01 | 1 | 409 | 35 | 0 | 0 | 637 |
+| last180d | 2026-06-03 | 2 | 588 | 39 | 0 | 0 | 920 |
+| 360d | 2025-12-05 | 3 | 870 | 39 | 0 | 0 | 1280 |
+| last720d | 2024-12-10 | 4 | 1026 | 39 | 0 | 0 | 1563 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for thrift lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:44:52Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:03:23Z._
