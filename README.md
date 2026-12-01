@@ -30,9 +30,9 @@ Overall score: **6.9 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 4/26 approved changesets -- score normalized to 1
+- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
+- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.25.0` (2026-09-30)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-01
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 10,974 · **Forks**: 4,130 · **Open issues**: 0 · **Contributors**: 525
+- **Stars**: 10,973 · **Forks**: 4,130 · **Open issues**: 0 · **Contributors**: 525
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 1900 · **Open PRs**: 39 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 8640
+- **Releases**: 19 · **Merged PRs**: 1904 · **Open PRs**: 43 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 8644
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 134 | 33 | 0 | 0 | 147 |
-| last60d | 2026-10-01 | 0 | 201 | 33 | 0 | 0 | 327 |
-| 90d | 2026-09-01 | 1 | 409 | 35 | 0 | 0 | 637 |
-| last180d | 2026-06-03 | 2 | 588 | 39 | 0 | 0 | 920 |
-| 360d | 2025-12-05 | 3 | 870 | 39 | 0 | 0 | 1280 |
-| last720d | 2024-12-10 | 4 | 1026 | 39 | 0 | 0 | 1563 |
+| 30d | 2026-11-01 | 0 | 129 | 37 | 0 | 0 | 151 |
+| last60d | 2026-10-02 | 0 | 204 | 37 | 0 | 0 | 331 |
+| 90d | 2026-09-02 | 1 | 402 | 38 | 0 | 0 | 641 |
+| last180d | 2026-06-04 | 2 | 591 | 43 | 0 | 0 | 924 |
+| 360d | 2025-12-06 | 3 | 874 | 43 | 0 | 0 | 1284 |
+| last720d | 2024-12-11 | 4 | 1030 | 43 | 0 | 0 | 1566 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for thrift lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:03:23Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:55:42Z._
