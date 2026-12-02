@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,973 · **Forks**: 4,130 · **Open issues**: 0 · **Contributors**: 525
+- **Stars**: 10,972 · **Forks**: 4,127 · **Open issues**: 0 · **Contributors**: 524
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 129 | 37 | 0 | 0 | 151 |
-| last60d | 2026-10-02 | 0 | 204 | 37 | 0 | 0 | 331 |
-| 90d | 2026-09-02 | 1 | 402 | 38 | 0 | 0 | 641 |
-| last180d | 2026-06-04 | 2 | 591 | 43 | 0 | 0 | 924 |
-| 360d | 2025-12-06 | 3 | 874 | 43 | 0 | 0 | 1284 |
-| last720d | 2024-12-11 | 4 | 1030 | 43 | 0 | 0 | 1566 |
+| 30d | 2026-11-02 | 0 | 128 | 37 | 0 | 0 | 151 |
+| last60d | 2026-10-03 | 0 | 203 | 37 | 0 | 0 | 331 |
+| 90d | 2026-09-03 | 1 | 394 | 38 | 0 | 0 | 641 |
+| last180d | 2026-06-05 | 2 | 589 | 43 | 0 | 0 | 924 |
+| 360d | 2025-12-07 | 3 | 874 | 43 | 0 | 0 | 1284 |
+| last720d | 2024-12-12 | 4 | 1028 | 43 | 0 | 0 | 1566 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for thrift lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:55:42Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:01:00Z._
