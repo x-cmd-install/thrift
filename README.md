@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,972 · **Forks**: 4,127 · **Open issues**: 0 · **Contributors**: 524
+- **Stars**: 10,972 · **Forks**: 4,128 · **Open issues**: 0 · **Contributors**: 524
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 1904 · **Open PRs**: 43 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 8644
+- **Releases**: 19 · **Merged PRs**: 1904 · **Open PRs**: 44 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 8644
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 128 | 37 | 0 | 0 | 151 |
-| last60d | 2026-10-03 | 0 | 203 | 37 | 0 | 0 | 331 |
-| 90d | 2026-09-03 | 1 | 394 | 38 | 0 | 0 | 641 |
-| last180d | 2026-06-05 | 2 | 589 | 43 | 0 | 0 | 924 |
-| 360d | 2025-12-07 | 3 | 874 | 43 | 0 | 0 | 1284 |
-| last720d | 2024-12-12 | 4 | 1028 | 43 | 0 | 0 | 1566 |
+| 30d | 2026-11-04 | 0 | 103 | 38 | 0 | 0 | 151 |
+| last60d | 2026-10-05 | 0 | 203 | 38 | 0 | 0 | 331 |
+| 90d | 2026-09-05 | 1 | 390 | 39 | 0 | 0 | 641 |
+| last180d | 2026-06-07 | 2 | 589 | 44 | 0 | 0 | 924 |
+| 360d | 2025-12-09 | 3 | 874 | 44 | 0 | 0 | 1284 |
+| last720d | 2024-12-14 | 4 | 1028 | 44 | 0 | 0 | 1563 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for thrift lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:01:00Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:42:38Z._
