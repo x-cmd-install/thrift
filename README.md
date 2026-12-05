@@ -14,7 +14,7 @@ x install thrift
 
 ## Code insight
 
-Total: **408,946** lines of code across **927** files in the top 5 languages.
+Total: **408,947** lines of code across **927** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.25.0` (2026-09-30)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-04
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 10,972 · **Forks**: 4,128 · **Open issues**: 0 · **Contributors**: 524
+- **Stars**: 10,971 · **Forks**: 4,128 · **Open issues**: 0 · **Contributors**: 524
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 1904 · **Open PRs**: 44 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 8644
+- **Releases**: 19 · **Merged PRs**: 1910 · **Open PRs**: 46 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 8650
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 103 | 38 | 0 | 0 | 151 |
-| last60d | 2026-10-05 | 0 | 203 | 38 | 0 | 0 | 331 |
-| 90d | 2026-09-05 | 1 | 390 | 39 | 0 | 0 | 641 |
-| last180d | 2026-06-07 | 2 | 589 | 44 | 0 | 0 | 924 |
-| 360d | 2025-12-09 | 3 | 874 | 44 | 0 | 0 | 1284 |
-| last720d | 2024-12-14 | 4 | 1028 | 44 | 0 | 0 | 1563 |
+| 30d | 2026-11-05 | 0 | 101 | 40 | 0 | 0 | 157 |
+| last60d | 2026-10-06 | 0 | 209 | 40 | 0 | 0 | 337 |
+| 90d | 2026-09-06 | 1 | 395 | 41 | 0 | 0 | 647 |
+| last180d | 2026-06-08 | 2 | 594 | 46 | 0 | 0 | 930 |
+| 360d | 2025-12-10 | 3 | 880 | 46 | 0 | 0 | 1290 |
+| last720d | 2024-12-15 | 4 | 1034 | 46 | 0 | 0 | 1569 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for thrift lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:42:38Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:18:12Z._
