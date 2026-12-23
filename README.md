@@ -14,7 +14,7 @@ x install thrift
 
 ## Code insight
 
-Total: **414,979** lines of code across **933** files in the top 5 languages.
+Total: **415,084** lines of code across **933** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -22,7 +22,7 @@ Total: **414,979** lines of code across **933** files in the top 5 languages.
 | Java | 34,579 | 11,447 | 6,081 | 321 |
 | C | 24,607 | 3,770 | 4,819 | 86 |
 | Go | 24,421 | 5,357 | 3,094 | 159 |
-| Ruby | 24,024 | 3,913 | 4,421 | 132 |
+| Ruby | 24,129 | 3,922 | 4,438 | 132 |
 
 ## OpenSSF Scorecard
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,975 · **Forks**: 4,130 · **Open issues**: 0 · **Contributors**: 525
+- **Stars**: 10,977 · **Forks**: 4,132 · **Open issues**: 0 · **Contributors**: 525
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 1981 · **Open PRs**: 38 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 8735
+- **Releases**: 19 · **Merged PRs**: 1983 · **Open PRs**: 38 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 8737
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 86 | 13 | 0 | 0 | 111 |
-| last60d | 2026-10-23 | 0 | 236 | 33 | 0 | 0 | 316 |
-| 90d | 2026-09-23 | 1 | 326 | 33 | 0 | 0 | 450 |
-| last180d | 2026-06-25 | 2 | 652 | 36 | 0 | 0 | 992 |
-| 360d | 2025-12-27 | 3 | 943 | 38 | 0 | 0 | 1369 |
-| last720d | 2025-01-01 | 4 | 1101 | 38 | 0 | 0 | 1653 |
+| 30d | 2026-11-23 | 0 | 88 | 12 | 0 | 0 | 113 |
+| last60d | 2026-10-24 | 0 | 237 | 33 | 0 | 0 | 318 |
+| 90d | 2026-09-24 | 1 | 328 | 33 | 0 | 0 | 452 |
+| last180d | 2026-06-26 | 2 | 653 | 36 | 0 | 0 | 994 |
+| 360d | 2025-12-28 | 3 | 945 | 38 | 0 | 0 | 1371 |
+| last720d | 2025-01-02 | 4 | 1103 | 38 | 0 | 0 | 1655 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for thrift lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:39:55Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:59:39Z._
