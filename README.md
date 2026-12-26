@@ -14,14 +14,14 @@ x install thrift
 
 ## Code insight
 
-Total: **415,337** lines of code across **934** files in the top 5 languages.
+Total: **415,627** lines of code across **938** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 92,355 | 15,290 | 14,909 | 235 |
-| Java | 34,577 | 11,447 | 6,080 | 321 |
+| Cpp | 92,646 | 15,365 | 14,956 | 238 |
+| Java | 34,654 | 11,474 | 6,095 | 322 |
 | C | 24,693 | 3,806 | 4,833 | 87 |
-| Go | 24,421 | 5,357 | 3,094 | 159 |
+| Go | 24,307 | 5,358 | 3,085 | 159 |
 | Ruby | 24,129 | 3,922 | 4,438 | 132 |
 
 ## OpenSSF Scorecard
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,976 · **Forks**: 4,131 · **Open issues**: 0 · **Contributors**: 525
+- **Stars**: 10,976 · **Forks**: 4,133 · **Open issues**: 0 · **Contributors**: 525
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 1991 · **Open PRs**: 31 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 8745
+- **Releases**: 19 · **Merged PRs**: 1998 · **Open PRs**: 73 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 8752
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 82 | 11 | 0 | 0 | 114 |
-| last60d | 2026-10-26 | 0 | 240 | 26 | 0 | 0 | 326 |
-| 90d | 2026-09-26 | 1 | 334 | 26 | 0 | 0 | 460 |
-| last180d | 2026-06-28 | 2 | 661 | 29 | 0 | 0 | 1002 |
-| 360d | 2025-12-30 | 3 | 953 | 31 | 0 | 0 | 1379 |
-| last720d | 2025-01-04 | 4 | 1111 | 31 | 0 | 0 | 1663 |
+| 30d | 2026-11-26 | 0 | 81 | 59 | 0 | 0 | 120 |
+| last60d | 2026-10-27 | 0 | 243 | 68 | 0 | 0 | 333 |
+| 90d | 2026-09-27 | 1 | 322 | 68 | 0 | 0 | 467 |
+| last180d | 2026-06-29 | 2 | 667 | 71 | 0 | 0 | 1009 |
+| 360d | 2025-12-31 | 3 | 959 | 73 | 0 | 0 | 1386 |
+| last720d | 2025-01-05 | 4 | 1118 | 73 | 0 | 0 | 1670 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for thrift lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:53:10Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:41:02Z._
