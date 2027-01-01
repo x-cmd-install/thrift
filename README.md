@@ -30,7 +30,7 @@ Overall score: **6.9 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Code-Review** (1/10) — Found 5/30 approved changesets -- score normalized to 1
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.25.0` (2026-09-30)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 10,980 · **Forks**: 4,133 · **Open issues**: 0 · **Contributors**: 525
+- **Stars**: 10,979 · **Forks**: 4,133 · **Open issues**: 0 · **Contributors**: 525
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 2011 · **Open PRs**: 107 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 8765
+- **Releases**: 19 · **Merged PRs**: 2013 · **Open PRs**: 112 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 8767
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 81 | 93 | 0 | 0 | 95 |
-| last60d | 2026-11-01 | 0 | 236 | 102 | 0 | 0 | 305 |
-| 90d | 2026-10-02 | 0 | 311 | 102 | 0 | 0 | 452 |
-| last180d | 2026-07-04 | 2 | 670 | 105 | 0 | 0 | 995 |
-| 360d | 2026-01-05 | 3 | 968 | 107 | 0 | 0 | 1392 |
-| last720d | 2025-01-10 | 4 | 1128 | 107 | 0 | 0 | 1681 |
+| 30d | 2026-12-02 | 0 | 83 | 98 | 0 | 0 | 97 |
+| last60d | 2026-11-02 | 0 | 237 | 107 | 0 | 0 | 307 |
+| 90d | 2026-10-03 | 0 | 312 | 107 | 0 | 0 | 454 |
+| last180d | 2026-07-05 | 2 | 669 | 110 | 0 | 0 | 997 |
+| 360d | 2026-01-06 | 3 | 970 | 112 | 0 | 0 | 1394 |
+| last720d | 2025-01-11 | 4 | 1130 | 112 | 0 | 0 | 1681 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for thrift lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:13:11Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:34:37Z._
