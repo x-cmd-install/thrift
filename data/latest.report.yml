@@ -2,25 +2,25 @@ about:
   description: "Apache Thrift"
   license: Apache-2.0
   homepage: https://thrift.apache.org/
-  head: afa85a6
+  head: effa551
   archived: false
   latestVersion: "v0.25.0"
   latestRelease: "v0.25.0"
   latestPrerelease: "lib/go/thrift/v0.0.1-do-not-use"
-  collectedAt: 2027-01-01T07:34:25Z
+  collectedAt: 2027-01-02T07:19:41Z
 timeline:
   created: 2009-09-18
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-01
   lastVersion: 2026-09-30
   lastRelease: 2026-09-30
   lastPrerelease: 2021-10-18
 popularity:
-  star: 10979
+  star: 10978
   watcher: 440
-  fork: 4133
+  fork: 4134
   release: 19
   contributor: 525
-  pullRequest: 4419
+  pullRequest: 4423
   issue: 0
 language:
   C++: 5620013
@@ -63,63 +63,63 @@ language:
 totalBytes: 19853457
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
-    mergedPR: 83
-    openPR: 98
+    mergedPR: 85
+    openPR: 99
     closedIssue: 0
     openIssue: 0
-    commit: 97
+    commit: 99
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
-    mergedPR: 237
-    openPR: 107
+    mergedPR: 238
+    openPR: 109
     closedIssue: 0
     openIssue: 0
-    commit: 307
+    commit: 309
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
-    mergedPR: 312
-    openPR: 107
+    mergedPR: 314
+    openPR: 109
     closedIssue: 0
     openIssue: 0
-    commit: 454
+    commit: 456
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 2
     mergedPR: 669
-    openPR: 110
+    openPR: 112
     closedIssue: 0
     openIssue: 0
-    commit: 997
+    commit: 999
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 3
-    mergedPR: 970
-    openPR: 112
+    mergedPR: 972
+    openPR: 114
     closedIssue: 0
     openIssue: 0
-    commit: 1394
+    commit: 1396
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 4
-    mergedPR: 1130
-    openPR: 112
+    mergedPR: 1132
+    openPR: 114
     closedIssue: 0
     openIssue: 0
-    commit: 1681
+    commit: 1683
 total:
   release: 19
-  mergedPR: 2013
-  openPR: 112
+  mergedPR: 2015
+  openPR: 114
   closedIssue: 0
   openIssue: 0
-  commit: 8767
+  commit: 8769
 ---
 path: /home/runner/.x-repo/github.com/apache/thrift
-collectedAt: 2027-01-01T07:34:31Z
+collectedAt: 2027-01-02T07:19:50Z
 loc:
   Cpp:
     code: 92678
@@ -620,4 +620,4 @@ checks:
     details:
       - 'Warn: 29 commits out of 30 are checked with a SAST tool'
 ---
-{"id":400462491,"author":{"login":"Jens-G","id":5834733,"node_id":"MDQ6VXNlcjU4MzQ3MzM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAAS9U84X3pKb","tag_name":"v0.25.0","target_commitish":"master","name":"Version 0.25.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-09-30T21:46:53Z","updated_at":"2026-10-01T22:22:30Z","published_at":"2026-09-30T21:48:52Z","assets":[{"id":604246446,"node_id":"RA_kwDOAAS9U84kBBGu","name":"thrift-0.25.0-setup.exe","label":"","uploader":{"login":"Jens-G","id":5834733,"node_id":"MDQ6VXNlcjU4MzQ3MzM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-msdownload","state":"uploaded","size":2803100,"digest":"sha256:c94286cb0422f02cbf0032931c85cfba5940e13efccf10c1f5cf21b1398fd666","download_count":1263,"created_at":"2026-10-01T22:22:29Z","updated_at":"2026-10-01T22:22:30Z"}],"body":"Please head over to the official release download source:\r\nhttp://thrift.apache.org/download\r\n\r\nThe assets listed below are added by Github based on the release tag and they will therefore not match the checkums published on the Thrift project website."}
+{"id":400462491,"author":{"login":"Jens-G","id":5834733,"node_id":"MDQ6VXNlcjU4MzQ3MzM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAAS9U84X3pKb","tag_name":"v0.25.0","target_commitish":"master","name":"Version 0.25.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-09-30T21:46:53Z","updated_at":"2026-10-01T22:22:30Z","published_at":"2026-09-30T21:48:52Z","assets":[{"id":604246446,"node_id":"RA_kwDOAAS9U84kBBGu","name":"thrift-0.25.0-setup.exe","label":"","uploader":{"login":"Jens-G","id":5834733,"node_id":"MDQ6VXNlcjU4MzQ3MzM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-msdownload","state":"uploaded","size":2803100,"digest":"sha256:c94286cb0422f02cbf0032931c85cfba5940e13efccf10c1f5cf21b1398fd666","download_count":1277,"created_at":"2026-10-01T22:22:29Z","updated_at":"2026-10-01T22:22:30Z"}],"body":"Please head over to the official release download source:\r\nhttp://thrift.apache.org/download\r\n\r\nThe assets listed below are added by Github based on the release tag and they will therefore not match the checkums published on the Thrift project website."}
