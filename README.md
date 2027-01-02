@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.25.0` (2026-09-30)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-01
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 10,979 · **Forks**: 4,133 · **Open issues**: 0 · **Contributors**: 525
+- **Stars**: 10,978 · **Forks**: 4,134 · **Open issues**: 0 · **Contributors**: 525
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 2013 · **Open PRs**: 112 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 8767
+- **Releases**: 19 · **Merged PRs**: 2015 · **Open PRs**: 114 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 8769
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 83 | 98 | 0 | 0 | 97 |
-| last60d | 2026-11-02 | 0 | 237 | 107 | 0 | 0 | 307 |
-| 90d | 2026-10-03 | 0 | 312 | 107 | 0 | 0 | 454 |
-| last180d | 2026-07-05 | 2 | 669 | 110 | 0 | 0 | 997 |
-| 360d | 2026-01-06 | 3 | 970 | 112 | 0 | 0 | 1394 |
-| last720d | 2025-01-11 | 4 | 1130 | 112 | 0 | 0 | 1681 |
+| 30d | 2026-12-03 | 0 | 85 | 99 | 0 | 0 | 99 |
+| last60d | 2026-11-03 | 0 | 238 | 109 | 0 | 0 | 309 |
+| 90d | 2026-10-04 | 0 | 314 | 109 | 0 | 0 | 456 |
+| last180d | 2026-07-06 | 2 | 669 | 112 | 0 | 0 | 999 |
+| 360d | 2026-01-07 | 3 | 972 | 114 | 0 | 0 | 1396 |
+| last720d | 2025-01-12 | 4 | 1132 | 114 | 0 | 0 | 1683 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for thrift lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:34:37Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:19:56Z._
